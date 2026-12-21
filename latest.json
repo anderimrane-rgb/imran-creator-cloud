@@ -1,10 +1,10 @@
 {
-  "version": "2.2.9",
+  "version": "2.3.0",
   "min_supported_version": "2.0.0",
-  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.2.9.zip",
-  "sha256": "a5e01f801f3e418c01b79a70826f7b635d391fe05afcefa488e92d3319e6e229",
-  "signature": "d541dc9112b1358dbadc9afb4c08e966e77cdfdc1dbc2f378f3b1ef6ba87ab84",
-  "release_notes": "v2.2.9: AI Clipper Studio Pro Polish (collapsed Gemini key bar, centered bottom nav dock, decluttered clip cards, dedicated AI_Clips folder, Gemini analysis cache & quota handling) + Clean Daylight themes + Test Cookies + English UI.",
+  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.3.0.zip",
+  "sha256": "71a1707f7219ec66f83e9b78c98c1ec0befac19618e24ed5608ed3bd3462ba09",
+  "signature": "edc66583bd15a1b6d809286f0455c2903529a5cc5a6c309b8db9851f09ec500a",
+  "release_notes": "v2.3.0: AI Clipper Pro Features (Live Caption Style Preview, Batch Download Header & Progress Bar, Copy Title & Hashtags, Exact Start-to-End Range Preview) + noembed CORS fix.",
   "is_mandatory": true,
-  "file_size": 1077309
+  "file_size": 1078811
 }
