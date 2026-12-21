@@ -1,10 +1,10 @@
 {
-  "version": "2.2.7",
+  "version": "2.2.8",
   "min_supported_version": "2.0.0",
-  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.2.7.zip",
-  "sha256": "9cba041ca6b43d0831f8611f050f250df8c9c1d4e96cffca48eed2898a50594d",
-  "signature": "c838c2b7e36c551af57ee67452b25db6a51a407fcb5171289b4f8313790de7d8",
-  "release_notes": "v2.2.7: Pro Studio UI + 4 Themes (Midnight, Emerald, Gold, Clean Daylight), fixed double header in AI Studio, fixed Windows Browse folder picker, safe Clean History + Auto-Clean, 100% English UI, YouTube 1080p HD fix.",
+  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.2.8.zip",
+  "sha256": "26de420fe4acce0b3a0a77b7829973cec93fb11e5ce7699cf8b78d628103fa2c",
+  "signature": "0831619fe97f047a8cc63121b82fc8cbdde940565f1b568b51f2d69fbda748a0",
+  "release_notes": "v2.2.8: Test Cookies health checker, Downloaded Media platform & quality badges, Clean Daylight Pro Studio UI + 4 themes, fixed AI Studio double header, Windows Browse picker, safe Clean History + Auto-Clean, 100% English UI.",
   "is_mandatory": true,
-  "file_size": 1069115
+  "file_size": 1075320
 }
