@@ -1,10 +1,10 @@
 {
-  "version": "2.2.8",
+  "version": "2.2.9",
   "min_supported_version": "2.0.0",
-  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.2.8.zip",
-  "sha256": "26de420fe4acce0b3a0a77b7829973cec93fb11e5ce7699cf8b78d628103fa2c",
-  "signature": "0831619fe97f047a8cc63121b82fc8cbdde940565f1b568b51f2d69fbda748a0",
-  "release_notes": "v2.2.8: Test Cookies health checker, Downloaded Media platform & quality badges, Clean Daylight Pro Studio UI + 4 themes, fixed AI Studio double header, Windows Browse picker, safe Clean History + Auto-Clean, 100% English UI.",
+  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.2.9.zip",
+  "sha256": "a5e01f801f3e418c01b79a70826f7b635d391fe05afcefa488e92d3319e6e229",
+  "signature": "d541dc9112b1358dbadc9afb4c08e966e77cdfdc1dbc2f378f3b1ef6ba87ab84",
+  "release_notes": "v2.2.9: AI Clipper Studio Pro Polish (collapsed Gemini key bar, centered bottom nav dock, decluttered clip cards, dedicated AI_Clips folder, Gemini analysis cache & quota handling) + Clean Daylight themes + Test Cookies + English UI.",
   "is_mandatory": true,
-  "file_size": 1075320
+  "file_size": 1077309
 }
