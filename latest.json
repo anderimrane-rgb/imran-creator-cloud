@@ -1,10 +1,10 @@
 {
-  "version": "2.3.0",
+  "version": "2.4.0",
   "min_supported_version": "2.0.0",
-  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.3.0.zip",
-  "sha256": "71a1707f7219ec66f83e9b78c98c1ec0befac19618e24ed5608ed3bd3462ba09",
-  "signature": "edc66583bd15a1b6d809286f0455c2903529a5cc5a6c309b8db9851f09ec500a",
-  "release_notes": "v2.3.0: AI Clipper Pro Features (Live Caption Style Preview, Batch Download Header & Progress Bar, Copy Title & Hashtags, Exact Start-to-End Range Preview) + noembed CORS fix.",
+  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.4.0.zip",
+  "sha256": "e5392c09becf7b619a3f1a686a3fc536641cc1d49b65a0c1c44cd61fb412ab5f",
+  "signature": "b8ea28b1f26c64668d78c82a18e61ec0b982109a19fb5329358d377856ce3ac6",
+  "release_notes": "v2.4.0: AI Clipper Brand Kit (Jump-Cut Dead Air, 3.5s Top Hook Banner, @Channel Watermark, TikTok/Reels Safe-Zone Overlay) + Reliable Auto-Updater + Clean Daylight active tab contrast fix.",
   "is_mandatory": true,
-  "file_size": 1078811
+  "file_size": 1084921
 }
