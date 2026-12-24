@@ -1,10 +1,10 @@
 {
-  "version": "2.5.0",
+  "version": "2.5.5",
   "min_supported_version": "2.0.0",
-  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.5.0.zip",
-  "sha256": "2cdd24274bcf86b70c85ac95041873cad8697f9bae9cab4fff6af088eaa38a2f",
-  "signature": "30ad0a152b76d040ae593d3d801def1741d8a297158a548430b9d01e0a3d0b34",
-  "release_notes": "v2.5.0: 1-Click Platform Presets (TikTok 60s / Reels 90s / Shorts 59s + -14 LUFS loudness), Multi-Language Auto-Translation & AI Voiceover Dubbing Pack (multi-endpoint fallback), and Custom Split-Screen Background Video Loops.",
+  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.5.5.zip",
+  "sha256": "fdc78be7f18a860588e68ae5ec4a425a657188a3629e9a74242c9c9104e17dc1",
+  "signature": "cdd971b83633eda2ab37b63f8d9afa21329152050bb00cbf5c6e3a8b5bc9dc9a",
+  "release_notes": "v2.5.5: 35-Day Free Trial (clean UI, zero buy/PRO buttons until Day 36), soft 3-day reminder, WhatsApp auto-fill Device ID, hardened bytecode-only security, anti-clock-rollback guard, upgraded Hook Banner, RTL Urdu captions, Caption Font selector, inline preview fix.",
   "is_mandatory": true,
-  "file_size": 1100207
+  "file_size": 1015707
 }
