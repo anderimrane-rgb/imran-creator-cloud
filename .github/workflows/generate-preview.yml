@@ -98,7 +98,7 @@ jobs:
 
           # WhatsApp CTA bar at bottom (right-aligned tag)
           draw.rounded_rectangle((96, 512, W - 96, 568), radius=18, fill=(37, 211, 102))
-          draw.text((126, 524), "WhatsApp Support & Keys:  +92 340 0724575", font=f_wa, fill=(5, 46, 22))
+          draw.text((126, 524), "WhatsApp Support:  +92 340 0724575", font=f_wa, fill=(5, 46, 22))
           tag_txt = "Standalone APK"
           tb = draw.textbbox((0, 0), tag_txt, font=f_tag)
           draw.text((W - 126 - (tb[2] - tb[0]), 528), tag_txt, font=f_tag, fill=(5, 46, 22))
