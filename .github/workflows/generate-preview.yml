@@ -44,18 +44,21 @@ jobs:
           # Outer glass card
           draw.rounded_rectangle((48, 46, W - 48, H - 46), radius=34, fill=(17, 22, 37), outline=(58, 72, 112), width=3)
 
-          # Top gradient pill
-          draw.rounded_rectangle((96, 94, 495, 146), radius=26, fill=(18, 56, 48), outline=(16, 185, 129), width=2)
-
           bold = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
           reg = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
           f_pill = ImageFont.truetype(bold, 22)
           f_title = ImageFont.truetype(bold, 66)
           f_sub = ImageFont.truetype(reg, 29)
-          f_chip = ImageFont.truetype(bold, 22)
+          f_chip = ImageFont.truetype(bold, 21)
           f_wa = ImageFont.truetype(bold, 28)
+          f_tag = ImageFont.truetype(bold, 20)
 
-          draw.text((120, 107), "FREE DOWNLOAD  •  PC & ANDROID", font=f_pill, fill=(52, 211, 153))
+          # Top gradient pill (auto-sized)
+          pill_txt = "FREE DOWNLOAD  •  PC & ANDROID"
+          pb = draw.textbbox((0, 0), pill_txt, font=f_pill)
+          pw = pb[2] - pb[0]
+          draw.rounded_rectangle((96, 94, 96 + pw + 48, 146), radius=26, fill=(18, 56, 48), outline=(16, 185, 129), width=2)
+          draw.text((120, 107), pill_txt, font=f_pill, fill=(52, 211, 153))
 
           # Logo icon badge right side
           bx, by, bs = 890, 148, 198
@@ -84,16 +87,21 @@ jobs:
           draw.text((96, 344), "Bulk Video Downloader + AI Viral Hook Finder", font=f_sub, fill=(203, 213, 225))
           draw.text((96, 384), "9:16 Auto-Reframe, Captions & Direct URL Clips", font=f_sub, fill=(148, 163, 184))
 
-          # Feature chips
-          chips = [("YouTube & Shorts", 96, 444, 330), ("TikTok & Reels", 346, 444, 560), ("Urdu & EN Captions", 576, 444, 838)]
-          for lbl, x1, y1, x2 in chips:
-              draw.rounded_rectangle((x1, y1, x2, y1+48), radius=14, fill=(24, 32, 54), outline=(55, 68, 104), width=2)
-              draw.text((x1+18, y1+11), lbl, font=f_chip, fill=(226, 232, 240))
+          # Feature chips (auto-sized)
+          cx_pos = 96
+          for lbl in ["YouTube & Shorts", "TikTok & Reels", "Urdu & EN Captions"]:
+              cb = draw.textbbox((0, 0), lbl, font=f_chip)
+              cw = (cb[2] - cb[0]) + 36
+              draw.rounded_rectangle((cx_pos, 444, cx_pos + cw, 492), radius=14, fill=(24, 32, 54), outline=(55, 68, 104), width=2)
+              draw.text((cx_pos + 18, 456), lbl, font=f_chip, fill=(226, 232, 240))
+              cx_pos += cw + 14
 
-          # WhatsApp CTA bar at bottom
+          # WhatsApp CTA bar at bottom (right-aligned tag)
           draw.rounded_rectangle((96, 512, W - 96, 568), radius=18, fill=(37, 211, 102))
-          draw.text((130, 524), "WhatsApp Support & Keys:  +92 340 0724575", font=f_wa, fill=(5, 46, 22))
-          draw.text((878, 526), "No PC Needed APK", font=f_chip, fill=(5, 46, 22))
+          draw.text((126, 524), "WhatsApp Support & Keys:  +92 340 0724575", font=f_wa, fill=(5, 46, 22))
+          tag_txt = "Standalone APK"
+          tb = draw.textbbox((0, 0), tag_txt, font=f_tag)
+          draw.text((W - 126 - (tb[2] - tb[0]), 528), tag_txt, font=f_tag, fill=(5, 46, 22))
 
           img.save("preview.png", "PNG", optimize=True)
           print("PREVIEW_PNG_OK")
