@@ -2,6 +2,7 @@
   "version": "2.5.6",
   "min_supported_version": "2.0.0",
   "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.5.6.zip",
+  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.6.3/ImranCreatorSuite_Setup_v2.5.6.exe",
   "sha256": "33fb1aab503f8f9dbb2ce297a0671498343f6a77553a0649870d9c33077d65fc",
   "signature": "45056dd2336943fe88c930b86992b941311eaafff5cca48e923c3ee56bc6bfff",
   "release_notes": "v2.5.6: Major speed & stability update! 4 parallel download workers, faster YouTube downloads (concurrent fragments + 10MB chunks), 2x-3x faster AI Auto-Reframe & GPU/CPU clip export with reframe cache & parallel jump-cut check, and fixed YouTube clip export hang (-c copy + 15s socket timeout).",
