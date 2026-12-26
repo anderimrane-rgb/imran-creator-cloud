@@ -1,8 +1,8 @@
 {
   "version": "2.6.3",
   "version_code": 5,
-  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/latest",
-  "armv7_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/latest",
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.6.3/ImranCreatorSuite_Android_v2.6.3_arm64.apk",
+  "armv7_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.6.3/ImranCreatorSuite_Android_v2.6.3_armv7.apk",
   "size_label": "~54 MB",
   "notes": "v2.6.3: In-app auto-updater, 35-day trial with soft reminder & auto-lock, 1-tap viral caption + hashtags copy, direct URL clip cutting, captions, hook banner, watermark, background downloads."
 }
