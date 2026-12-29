@@ -1,11 +1,11 @@
 {
-  "version": "2.5.6",
+  "version": "2.5.7",
   "min_supported_version": "2.0.0",
-  "download_url": "https://imranmehar.pythonanywhere.com/api/v1/updates/download/ImranCreatorSuite_v2.5.6.zip",
-  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.6.3/ImranCreatorSuite_Setup_v2.5.6.exe",
-  "sha256": "33fb1aab503f8f9dbb2ce297a0671498343f6a77553a0649870d9c33077d65fc",
-  "signature": "45056dd2336943fe88c930b86992b941311eaafff5cca48e923c3ee56bc6bfff",
-  "release_notes": "v2.5.6: Major speed & stability update! 4 parallel download workers, faster YouTube downloads (concurrent fragments + 10MB chunks), 2x-3x faster AI Auto-Reframe & GPU/CPU clip export with reframe cache & parallel jump-cut check, and fixed YouTube clip export hang (-c copy + 15s socket timeout).",
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.7/ImranCreatorSuite_v2.5.7.zip",
+  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.7/ImranCreatorSuite_Setup_v2.5.7.exe",
+  "sha256": "57fd03f366487799c40f9cd74666992f7a1071d40cbc0683fb82dcb9920c39ac",
+  "signature": "5167b77623aec4f3fb40abb9eb2d2e9fd20f30c5ce6912329ae21bd9425679eb",
+  "release_notes": "v2.5.7: Full bug-fix & reliability update! Bundled yt_dlp 2026.12.12 + yt_dlp_ejs 0.9.0, fixed snap_clip_bounds (no 9:18->5:00 1s bug), plus 21 stability & performance fixes.",
   "is_mandatory": true,
-  "file_size": 1018482
+  "file_size": 1247311
 }
