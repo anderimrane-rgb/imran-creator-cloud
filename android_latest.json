@@ -1,8 +1,8 @@
 {
-  "version": "2.6.3",
-  "version_code": 5,
-  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.6.3/ImranCreatorSuite_Android_v2.6.3_arm64.apk",
-  "armv7_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.6.3/ImranCreatorSuite_Android_v2.6.3_armv7.apk",
-  "size_label": "~54 MB",
-  "notes": "v2.6.3: In-app auto-updater, 35-day trial with soft reminder & auto-lock, 1-tap viral caption + hashtags copy, direct URL clip cutting, captions, hook banner, watermark, background downloads."
+  "version": "2.7.7",
+  "version_code": 19,
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.7.7/ImranCreatorSuite_Android_v2.7.7_arm64.apk",
+  "armv7_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.7.7/ImranCreatorSuite_Android_v2.7.7_armv7.apk",
+  "size_label": "~62 MB",
+  "notes": "v2.7.7: HD 720p/1080p NO-JS YouTube streaming, exact synced YouTube .vtt captions + chunked Gemini fallback, FFmpeg + ML Kit smart face tracking with auto Blur Fit, max 12 clips + batch render, and 1-tap YouTube sign-in."
 }
