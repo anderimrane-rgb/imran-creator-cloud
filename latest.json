@@ -1,11 +1,12 @@
 {
-  "version": "2.5.7",
+  "version": "2.5.8",
   "min_supported_version": "2.0.0",
-  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.7/ImranCreatorSuite_v2.5.7.zip",
-  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.7/ImranCreatorSuite_Setup_v2.5.7.exe",
-  "sha256": "57fd03f366487799c40f9cd74666992f7a1071d40cbc0683fb82dcb9920c39ac",
-  "signature": "5167b77623aec4f3fb40abb9eb2d2e9fd20f30c5ce6912329ae21bd9425679eb",
-  "release_notes": "v2.5.7: Full bug-fix & reliability update! Bundled yt_dlp 2026.12.12 + yt_dlp_ejs 0.9.0, fixed snap_clip_bounds (no 9:18->5:00 1s bug), plus 21 stability & performance fixes.",
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_v2.5.8.zip",
+  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_Setup_v2.5.8.exe",
+  "portable_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_v2.5.8_Full.zip",
+  "sha256": "eef173dbf630a2512498bef24b1ddad4d9291be70f0509a131ac70148979cbe4",
+  "signature": "f9f0ddc4db5cec2fd758de183b2249ce5fd113810c59cef468ac44ea3126a9b0",
+  "release_notes": "v2.5.8: Clean low-warning Windows installer (removed VBScript & nested EXE triggers + added publisher metadata), 20 MB smaller (~112 MB), plus yt_dlp 2026.12.12 and all bug fixes.",
   "is_mandatory": true,
-  "file_size": 1247311
+  "file_size": 1151033
 }
