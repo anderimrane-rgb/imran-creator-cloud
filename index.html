@@ -164,7 +164,7 @@ footer a { color: var(--wa); font-weight: 800; text-decoration: none; }
     <div class="card">
       <div class="ico">💻</div>
       <h2>Windows PC Software</h2>
-      <div class="meta" id="pcVer">v2.5.7 • 1-Click Installer • ~131 MB</div>
+      <div class="meta" id="pcVer">v2.5.8 • 1-Click Installer • ~112 MB</div>
       <ul>
         <li>4 Parallel Fast Bulk Downloads</li>
         <li>AI Face-Tracking 9:16 Auto-Reframe</li>
@@ -173,8 +173,9 @@ footer a { color: var(--wa); font-weight: 800; text-decoration: none; }
         <li>1-Click TikTok / Reels / Shorts Presets</li>
         <li>Automatic Cloud Updates Built In</li>
       </ul>
-      <a id="pcExeBtn" class="btn" href="https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.7/ImranCreatorSuite_Setup_v2.5.7.exe">⬇️ Download Windows Installer (.exe)</a>
-      <div class="hint">💡 File download na ho ya antivirus warning aaye to WhatsApp par message karein — direct file &amp; setup help mil jayegi.</div>
+      <a id="pcExeBtn" class="btn" href="https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_Setup_v2.5.8.exe">⬇️ Download Windows Installer (.exe)</a>
+      <a id="pcZipBtn" class="btn sec" href="https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_v2.5.8_Full.zip">📦 Portable ZIP (Extract &amp; Run • ~150 MB)</a>
+      <div class="hint">💡 Chrome warning aaye to <b>Ctrl+J → Keep anyway</b>. Windows blue screen aaye to <b>More info → Run anyway</b>. (Ya Portable ZIP extract karke <b>Launch_ImranCreatorSuite.bat</b> chalayein.)</div>
       <a class="btn wa" href="https://wa.me/923400724575?text=Hi%20Imran%2C%20I%20need%20help%20with%20Imran%20Creator%20Suite%20PC." target="_blank" rel="noopener">💬 WhatsApp: +92 340 0724575</a>
     </div>
   </div>
@@ -245,9 +246,12 @@ fetch("android_latest.json?cb=" + Date.now()).then(function(r){ return r.ok ? r.
 
 fetch("latest.json?cb=" + Date.now()).then(function(r){ return r.ok ? r.json() : null; }).then(function(d){
   if (!d) return;
-  if (d.version) document.getElementById("pcVer").textContent = "v" + d.version + " • 1-Click Installer • ~131 MB";
+  if (d.version) document.getElementById("pcVer").textContent = "v" + d.version + " • 1-Click Installer • ~112 MB";
   if (d.installer_url && !/.zip$/i.test(d.installer_url)) {
     document.getElementById("pcExeBtn").href = d.installer_url;
+  }
+  if (d.portable_url && document.getElementById("pcZipBtn")) {
+    document.getElementById("pcZipBtn").href = d.portable_url;
   }
 }).catch(function(){});
 </script>
