@@ -1,12 +1,12 @@
 {
-  "version": "2.5.8",
+  "version": "2.5.10",
   "min_supported_version": "2.0.0",
-  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_v2.5.8.zip",
-  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_Setup_v2.5.8.exe",
-  "portable_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.8/ImranCreatorSuite_v2.5.8_Full.zip",
-  "sha256": "eef173dbf630a2512498bef24b1ddad4d9291be70f0509a131ac70148979cbe4",
-  "signature": "f9f0ddc4db5cec2fd758de183b2249ce5fd113810c59cef468ac44ea3126a9b0",
-  "release_notes": "v2.5.8: Clean low-warning Windows installer (removed VBScript & nested EXE triggers + added publisher metadata), 20 MB smaller (~112 MB), plus yt_dlp 2026.12.12 and all bug fixes.",
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.10/ImranCreatorSuite_v2.5.10.zip",
+  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.10/ImranCreatorSuite_Setup_v2.5.10.exe",
+  "portable_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.10/ImranCreatorSuite_v2.5.10_Full.zip",
+  "sha256": "15d5a20449902d0c42d723e61ba563fee13e3f863efede40ee41612e9216eb0c",
+  "signature": "e6ce41c9eae3feaf4e7f48d6bf8589662b22e0f53a2ef430a4fb16fb27720eec",
+  "release_notes": "v2.5.10: 22+ platform smart downloader (URL cleanup, multi-stage cookie/TLS/mobile/browser retries, HTML video/m3u8 fallback, resumable direct HTTP downloads with Pause/Cancel/Range), SSRF & UTF-8 filename safety, and clean low-warning installer.",
   "is_mandatory": true,
-  "file_size": 1151033
+  "file_size": 1162453
 }
