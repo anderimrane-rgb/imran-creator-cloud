@@ -1,8 +1,8 @@
 {
-  "version": "2.7.7",
-  "version_code": 19,
-  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.7.7/ImranCreatorSuite_Android_v2.7.7_arm64.apk",
-  "armv7_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.7.7/ImranCreatorSuite_Android_v2.7.7_armv7.apk",
+  "version": "2.7.9",
+  "version_code": 21,
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.7.9/ImranCreatorSuite_Android_v2.7.9_arm64.apk",
+  "armv7_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.7.9/ImranCreatorSuite_Android_v2.7.9_armv7.apk",
   "size_label": "~62 MB",
-  "notes": "v2.7.7: HD 720p/1080p NO-JS YouTube streaming, exact synced YouTube .vtt captions + chunked Gemini fallback, FFmpeg + ML Kit smart face tracking with auto Blur Fit, max 12 clips + batch render, and 1-tap YouTube sign-in."
+  "notes": "v2.7.9: Fixed -O/-g HD URL resolver, fixed cookie HD client list (default/tv/web_safari/mweb), non-sticky sign-in fallback, requested-language YouTube .vtt captions with overlap dedup, FFmpeg+ML Kit face tracking + Blur Fit fallback, and batch render safety."
 }
