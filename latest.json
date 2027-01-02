@@ -1,12 +1,12 @@
 {
-  "version": "2.5.10",
+  "version": "2.5.11",
   "min_supported_version": "2.0.0",
-  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.10/ImranCreatorSuite_v2.5.10.zip",
-  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.10/ImranCreatorSuite_Setup_v2.5.10.exe",
-  "portable_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.10/ImranCreatorSuite_v2.5.10_Full.zip",
-  "sha256": "15d5a20449902d0c42d723e61ba563fee13e3f863efede40ee41612e9216eb0c",
-  "signature": "e6ce41c9eae3feaf4e7f48d6bf8589662b22e0f53a2ef430a4fb16fb27720eec",
-  "release_notes": "v2.5.10: 22+ platform smart downloader (URL cleanup, multi-stage cookie/TLS/mobile/browser retries, HTML video/m3u8 fallback, resumable direct HTTP downloads with Pause/Cancel/Range), SSRF & UTF-8 filename safety, and clean low-warning installer.",
-  "is_mandatory": true,
-  "file_size": 1162453
+  "download_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.11/ImranCreatorSuite_v2.5.11.zip",
+  "installer_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.11/ImranCreatorSuite_Setup_v2.5.11.exe",
+  "portable_url": "https://github.com/anderimrane-rgb/imran-creator-cloud/releases/download/v2.5.11/ImranCreatorSuite_v2.5.11_Full.zip",
+  "sha256": "e2fb19dbac48ca0354466414aaf1c1a79f79e9d605240707a84e204168ec0348",
+  "signature": "2303bde291aee59378217d1ec49dded86244b3f3781e00e0454dd2c4fbc5eb5a",
+  "release_notes": "v2.5.11: Fixed PC auto-updater restart loop (.pyc entry-point detection, full .pyc rollback backup, 24s health retry, and 6h anti-loop cooldown). Plus 22+ platform smart downloader and all bug fixes.",
+  "is_mandatory": false,
+  "file_size": 1164154
 }
